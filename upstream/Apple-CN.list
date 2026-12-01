@@ -1,8 +1,8 @@
 # Apple-CN（上游同步，请勿手改；要排除规则请写 exclude/Apple-CN.list）
 # 来源：https://ruleset.skk.moe/List/non_ip/apple_cn.conf
-# 同步时间：2026-10-21 23:52 UTC
+# 同步时间：2026-12-01 09:08 UTC
 # 规则数：10（排除 0 条）
-DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,apple.com.cn
 DOMAIN-SUFFIX,cn.apple.com
 DOMAIN-SUFFIX,icloud.com.cn
